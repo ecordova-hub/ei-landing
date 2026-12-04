@@ -2,8 +2,15 @@
 # Project docs, sources (personal screenshot) and tool settings stay local.
 /*
 !/index.html
+!/privacy.html
 !/styles.css
 !/script.js
 !/favicon.svg
 !/README.md
 !/.gitignore
+!/assets/
+/assets/*
+!/assets/logo.png
+!/assets/hero-laptop.jpg
+!/assets/aekr-lockup-light-v1.svg
+!/assets/fonts/

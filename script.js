@@ -1,9 +1,10 @@
 // Language switch (EN/ES). Without JavaScript the page shows English.
 (function () {
   var root = document.documentElement;
+  // Each page may define its own titles via data-title-en / data-title-es on <html>.
   var titles = {
-    en: "Expansive Ideas — AI Consulting for SMBs",
-    es: "Expansive Ideas — Consultoría en IA para PyMEs"
+    en: root.getAttribute("data-title-en") || "Expansive Ideas® — AI Consulting for SMBs",
+    es: root.getAttribute("data-title-es") || "Expansive Ideas® — Consultoría en IA para PyMEs"
   };
 
   function setLang(lang) {

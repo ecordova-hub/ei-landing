@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="271pt" height="289pt" viewBox="105 65 271 289" role="img" aria-labelledby="title">
+<title id="title">AEKR — compact emblem and custom wordmark</title>
+<path id="top-accent" d="M 252.1 73.9 C 266.1422 77.861 277.4921 89.8855 281 104 C 284.2236 116.9706 280.8247 131.7061 271 141" fill="none" stroke="#F36C35" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="top-neutral" d="M 229 74 C 208.1602 78.6556 195.7715 100.9144 198 121" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="right-accent" d="M 286 124 C 296.0122 122.7822 306.9238 124.4449 315.75 129.64 C 325.4863 135.3708 332.685 145.4001 336 156" fill="none" stroke="#F36C35" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="right-neutral" d="M 336 178 C 332.4078 188.4933 325.0713 198.1169 315.32 203.78 C 308.908 207.5038 301.4518 209.5151 294.02 209.42 C 284.1365 209.2936 274.296 205.4418 267 199" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="bottom-right" d="M 282 216 C 283.3118 224.2013 280.7543 232.6946 276.37 239.98 C 270.6518 249.4819 261.8261 256.9293 251 259" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="bottom-left" d="M 229 259 C 218.3567 256.7249 209.3453 249.2942 203.79 239.87 C 200.0544 233.5328 197.8816 226.2941 197.92 218.98 C 197.9759 208.3402 202.7112 197.5407 211 191" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="left-bottom" d="M 191 209 C 182.397 210.4629 173.2252 208.3918 165.52 204.03 C 155.4383 198.3229 147.8675 188.6944 144 178" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="left-top" d="M 144 156 C 147.5797 145.1925 155.0493 135.0351 165.08 129.24 C 171.6476 125.4456 179.313 123.5213 186.99 123.61 C 197.4177 123.7304 207.8665 127.5649 215 135" fill="none" stroke="#1C1815" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="center-upper-right" d="M 227.5 147.5 C 234.6214 142.7864 244.2276 142.7911 251.5 146.98 C 255.0173 149.0059 257.9887 152.0106 260.02 155.5 C 262.0338 158.9593 263.1237 162.8949 263.25 167 C 263.4416 173.227 261.4158 179.844 255.5 182.5" fill="none" stroke="#1C1815" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="center-lower-left" d="M 250.5 187.5 C 243.7411 191.9137 235.0065 191.1657 228.32 187.16 C 224.8314 185.0701 221.9003 182.0933 219.9 178.56 C 217.9208 175.0639 216.8529 171.0229 216.92 167.03 C 217.0137 161.4515 219.3228 155.967 222.5 151.5" fill="none" stroke="#1C1815" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="tick-top" d="M 240 120 L 240 135" fill="none" stroke="#1C1815" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="tick-bottom" d="M 240 199 L 240 214" fill="none" stroke="#1C1815" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="tick-left" d="M 191 167 L 207 167" fill="none" stroke="#1C1815" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<path id="tick-right" d="M 272 167 L 287 167" fill="none" stroke="#1C1815" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"/>
+<circle id="point-top" cx="240.088" cy="71.796" r="4.751" fill="#1C1815"/>
+<circle id="point-right" cx="337.012" cy="166.762" r="4.716" fill="#1C1815"/>
+<circle id="point-bottom" cx="240.136" cy="260.486" r="4.722" fill="#1C1815"/>
+<circle id="point-left" cx="143.063" cy="166.822" r="4.773" fill="#1C1815"/>
+<circle id="point-center" cx="240.09" cy="167.168" r="5.829" fill="#1C1815"/>
+<circle id="a-point" cx="128.093" cy="340.216" r="2.893" fill="#F36C35"/>
+<path id="letter-a" d="M 107.8 349.5 L 127.8 311.4 L 148.7 349.5" fill="none" stroke="#1C1815" stroke-width="3.8" stroke-linecap="butt" stroke-linejoin="bevel" stroke-miterlimit="4"/>
+<path id="letter-e-top" d="M 188.2 311.5 L 221.9 311.5" fill="none" stroke="#1C1815" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path id="letter-e-middle" d="M 188.2 330.5 L 221.9 330.5" fill="none" stroke="#1C1815" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path id="letter-e-bottom" d="M 188.2 349.3 L 221.9 349.3" fill="none" stroke="#1C1815" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path id="letter-k-stem" d="M 264.1 311 L 264.1 350.3" fill="none" stroke="#1C1815" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path id="letter-k-arms" d="M 295.5 311 L 269.9 330 L 296.4 350.3" fill="none" stroke="#1C1815" stroke-width="3.7" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path id="letter-r" d="M 339 311.2 L 357 311.2 C 365.2 311.2 372 314.2 372 322.5 C 372 330.6 367.4 335.4 359 335.4 L 339 335.4 L 339 350.5 M 356 335.4 L 371.4 350.5" fill="none" stroke="#1C1815" stroke-width="3.8" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+</svg>
